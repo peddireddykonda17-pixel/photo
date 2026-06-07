@@ -1,0 +1,6 @@
+{
+  "name": "AI Video and Photo Generator",
+  "description": "Create AI generated videos and photos with customizable aspect ratios, custom durations up to 30s, live step-by-step AI thoughts tracker, interactive media storyboard player, and social media export capability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
